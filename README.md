@@ -111,6 +111,8 @@ let tts = EdgeTTS::builder()
 
 `timeout` is how long the service may stay silent. To bound a whole call, wrap it in `tokio::time::timeout`; dropping a call closes its connection.
 
+The defaults match Edge 159. Edge 159 reads the voice list from `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, and since 0.1.1 `voices_url` can point there too. The default stays on `speech.platform.bing.com` because the new list describes the voices differently: other `VoiceTag` values, often empty, and names such as "Andrew Multilingual" instead of "AndrewMultilingual".
+
 ### Voices
 
 ```rust
