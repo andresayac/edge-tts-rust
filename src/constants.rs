@@ -7,9 +7,9 @@ pub const WSS_URL: &str = "wss://api.msedgeservices.com/tts/cognitiveservices/we
 pub const VOICES_URL: &str =
     "https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list";
 
-pub const CHROMIUM_FULL_VERSION: &str = "155.0.0.0";
-pub const CHROMIUM_MAJOR_VERSION: &str = "155";
-pub const SEC_MS_GEC_VERSION: &str = "1-155.0.4283.45";
+pub const CHROMIUM_FULL_VERSION: &str = "159.0.0.0";
+pub const CHROMIUM_MAJOR_VERSION: &str = "159";
+pub const SEC_MS_GEC_VERSION: &str = "1-159.0.4402.55";
 
 /// The voice used when a synthesis gets an empty voice.
 pub const DEFAULT_VOICE: &str = "en-US-AnaNeural";
@@ -58,8 +58,8 @@ pub(crate) fn voice_headers() -> Headers {
         (
             "Sec-CH-UA",
             format!(
-                "\"Microsoft Edge\";v=\"{CHROMIUM_MAJOR_VERSION}\", \
-                 \"Chromium\";v=\"{CHROMIUM_MAJOR_VERSION}\", \"Not(A:Brand\";v=\"24\""
+                "\"Microsoft Edge\";v=\"{CHROMIUM_MAJOR_VERSION}\", \"Not/A)Brand\";v=\"8\", \
+                 \"Chromium\";v=\"{CHROMIUM_MAJOR_VERSION}\""
             ),
         ),
         ("Sec-CH-UA-Mobile", "?0".into()),

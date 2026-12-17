@@ -102,7 +102,7 @@ use edge_tts::EdgeTTS;
 let tts = EdgeTTS::builder()
     .wss_url("wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1")
     .voices_url("https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list")
-    .sec_ms_gec_version("1-155.0.4283.45")
+    .sec_ms_gec_version("1-159.0.4402.55")
     .header("User-Agent", "...")                   // added to the default headers, or replacing one
     .timeout(Duration::from_secs(30))              // without data from the service
     .voices_cache_ttl(Duration::from_secs(600))    // zero fetches the voice list every time
