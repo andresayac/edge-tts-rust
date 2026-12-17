@@ -1,6 +1,6 @@
 [package]
 name = "edge-tts"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.88"
 description = "Text to speech with the online text-to-speech service of Microsoft Edge, without Edge, Windows or an API key."
