@@ -1,0 +1,13 @@
+/target
+
+# Generated audio
+*.mp3
+*.webm
+*.ogg
+*.wav
+
+# Editors
+.idea/
+.vscode/
+*.srt
+*.vtt
