@@ -449,8 +449,10 @@ impl EdgeTTS {
         };
         let mut retried = false;
         loop {
+            // NOTE: api.msedgeservices.com reads Ocp-Apim-Subscription-Key; speech.platform.bing.com ignores it.
             let url = format!(
-                "{}?TrustedClientToken={TRUSTED_CLIENT_TOKEN}&Sec-MS-GEC={}&Sec-MS-GEC-Version={}",
+                "{}?TrustedClientToken={TRUSTED_CLIENT_TOKEN}&Ocp-Apim-Subscription-Key={TRUSTED_CLIENT_TOKEN}\
+                 &Sec-MS-GEC={}&Sec-MS-GEC-Version={}",
                 self.voices_url,
                 sec_ms_gec(now()),
                 self.sec_ms_gec_version,

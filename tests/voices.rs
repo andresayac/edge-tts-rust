@@ -28,6 +28,10 @@ async fn normalizes_the_voices_like_the_node_package() {
 
     let request = &service.voice_requests()[0];
     assert_eq!(request.query["TrustedClientToken"], TRUSTED_CLIENT_TOKEN);
+    assert_eq!(
+        request.query["Ocp-Apim-Subscription-Key"],
+        TRUSTED_CLIENT_TOKEN
+    );
     assert!(!request.query["Sec-MS-GEC"].is_empty());
     assert_eq!(request.headers["accept-encoding"], "identity");
     assert!(
